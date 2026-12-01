@@ -8,7 +8,6 @@ updates:
       timezone: Canada/Eastern
     labels:
       - dependencies
-      - rubber-stamp
 
   - package-ecosystem: github-actions
     directory: '/'
@@ -18,4 +17,3 @@ updates:
       timezone: Canada/Eastern
     labels:
       - dependencies
-      - rubber-stamp
