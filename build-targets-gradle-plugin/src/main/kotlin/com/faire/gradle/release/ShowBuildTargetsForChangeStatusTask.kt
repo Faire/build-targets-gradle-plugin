@@ -45,7 +45,7 @@ internal abstract class ShowBuildTargetsForChangeStatusTask @Inject constructor(
 
   @Option(option = "currentCommitRef", description = "Current commit ref to compare against")
   @Internal // internal because we use the computed ref as @Input
-  val providedCurrentCommitRef = objects.property<String>()
+  val providedCurrentCommitRef: Property<String> = objects.property<String>()
 
   @Input
   val currentCommitRef: Provider<String> = objects.property<String>()
@@ -54,7 +54,7 @@ internal abstract class ShowBuildTargetsForChangeStatusTask @Inject constructor(
 
   @Option(option = "previousCommitRef", description = "Previous commit ref to compare against")
   @Internal // internal because we use the computed ref as @Input
-  val providedPreviousCommitRef = objects.property<String>()
+  val providedPreviousCommitRef: Property<String> = objects.property<String>()
 
   @Input
   val previousCommitRef: Provider<String> = objects.property<String>()

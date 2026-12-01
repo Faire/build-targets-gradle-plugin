@@ -1,6 +1,4 @@
 plugins {
-  `kotlin-dsl`
-
   id("faire.detekt")
   id("faire.gradle-plugin")
 }

@@ -1,6 +1,4 @@
 plugins {
-  alias(libs.plugins.kotlin)
-
   // Do not specify a version for kotlin-dsl:
   // https://docs.gradle.org/current/userguide/kotlin_dsl.html#sec:kotlin-dsl_plugin
   `kotlin-dsl`
@@ -30,6 +28,8 @@ java {
 dependencies {
   implementation(libs.pluginz.detekt)
   implementation(libs.pluginz.kotlin)
+  implementation(libs.pluginz.kotlin.assignment)
+  implementation(libs.pluginz.kotlin.sam.with.receiver)
   implementation(libs.pluginz.gradle.plugin.publish)
 
   testImplementation(gradleTestKit())
@@ -39,6 +39,7 @@ dependencies {
   testImplementation(libs.junit.jupiter.api)
 
   testRuntimeOnly(libs.junit.jupiter.engine)
+  testRuntimeOnly(libs.junit.platform.launcher)
 }
 
 tasks.test {

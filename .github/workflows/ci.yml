@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        gradle-version: ['current', '8.12.1', '7.6.4']
+        gradle-version: ['current', '8.14.8']
     steps:
       - name: Check out repository code
         uses: actions/checkout@v7
@@ -31,13 +31,13 @@ jobs:
           gradle-version: ${{ matrix.gradle-version }}
 
       - name: Compile classes
-        run: ./gradlew classes testClasses --continue
+        run: gradle classes testClasses --continue
 
       - name: Lint
-        run: ./gradlew detektMain detektTest --continue
+        run: gradle detektMain detektTest --continue
 
       - name: Check
-        run: ./gradlew check --continue
+        run: gradle check --continue
 
       - name: Verify Dependencies
-        run: ./gradlew buildHealth
+        run: gradle buildHealth

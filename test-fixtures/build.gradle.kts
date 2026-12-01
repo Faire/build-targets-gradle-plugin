@@ -1,5 +1,4 @@
 plugins {
-  `kotlin-dsl`
   id("faire.kotlin")
   `java-test-fixtures`
 }
