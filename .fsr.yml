@@ -1,0 +1,18 @@
+version: 2
+waivers:
+  - name: dependabot-gradle
+    reason: Dependabot Gradle dependency bumps; bot-authored, build files, version catalogs and wrapper only
+    rubber_stamp: true
+    applies_when:
+      authors:
+        any_of:
+          - "@dependabot[bot]"
+      files:
+        paths:
+          - (.*/)?(build|settings)\.gradle\.kts
+          - (.*/)?gradle\.properties
+          - (.*/)?gradle/[^/]+\.versions\.toml
+          - (.*/)?gradle/wrapper/gradle-wrapper\.(jar|properties)
+          - (.*/)?gradlew(\.bat)?
+    waives:
+      approvals: all
