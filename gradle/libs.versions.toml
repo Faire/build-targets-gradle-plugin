@@ -7,9 +7,9 @@ detekt = "1.23.6"
 gradle-better-testing = "0.0.6"
 
 junit-jupiter = "5.11.4"
-junit-platform = "1.10.2"
+junit-platform = "1.11.4"
 
-kotlin = "2.2.21"
+kotlin = "2.4.21"
 
 [libraries]
 
@@ -24,6 +24,7 @@ gson = { module = "com.google.code.gson:gson", version = "2.13.2" }
 
 junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "junit-jupiter" }
 junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junit-jupiter" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher", version.ref = "junit-platform" }
 
 navatwo-gradle-better-testing-junit5 = { module = "net.navatwo.gradle:gradle-plugin-better-testing-junit5", version.ref = "gradle-better-testing" }
 navatwo-gradle-better-testing-asserts = { module = "net.navatwo.gradle:gradle-plugin-better-testing-assertj-asserts", version.ref = "gradle-better-testing" }
@@ -33,6 +34,8 @@ pluginz-detekt = { module = "io.gitlab.arturbosch.detekt:detekt-gradle-plugin", 
 pluginz-gradle-plugin-publish = { module = "com.gradle.publish:plugin-publish-plugin", version = "1.2.1" }
 
 pluginz-kotlin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+pluginz-kotlin-assignment = { module = "org.jetbrains.kotlin:kotlin-assignment", version.ref = "kotlin" }
+pluginz-kotlin-sam-with-receiver = { module = "org.jetbrains.kotlin:kotlin-sam-with-receiver", version.ref = "kotlin" }
 
 [plugins]
 detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }

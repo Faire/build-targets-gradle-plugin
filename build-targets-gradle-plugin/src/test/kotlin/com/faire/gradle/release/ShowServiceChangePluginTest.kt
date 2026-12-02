@@ -303,6 +303,7 @@ internal class ShowServiceChangePluginTest {
     git(root, "init")
     git(root, "config", "user.email", "test@example.com")
     git(root, "config", "user.name", "test")
+    git(root, "config", "commit.gpgsign", "false")
     gitCommitAll(root, "Initial commit")
     gitEmptyCommit(root)
   }

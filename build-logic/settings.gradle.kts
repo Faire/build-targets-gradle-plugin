@@ -1,5 +1,12 @@
 rootProject.name = "build-logic"
 
+pluginManagement {
+  repositories {
+    mavenCentral()
+    gradlePluginPortal()
+  }
+}
+
 val javaVersionContents = rootDir.resolve(".java-version").readText()
 val devJavaVersion = JavaVersion.toVersion(javaVersionContents)
 if (JavaVersion.current() != devJavaVersion) {
@@ -7,7 +14,7 @@ if (JavaVersion.current() != devJavaVersion) {
 }
 
 plugins {
-    id("com.gradle.develocity") version("3.17.2")
+    id("com.gradle.develocity") version("4.6.1")
 }
 
 develocity {
