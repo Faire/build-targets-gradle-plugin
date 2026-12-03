@@ -16,7 +16,7 @@ kotlin = "2.4.21"
 assertj = { module = "org.assertj:assertj-core", version.ref = "assertj" }
 
 detekt-formatting = { module = "io.gitlab.arturbosch.detekt:detekt-formatting", version.ref = "detekt" }
-detekt-kotlin-compiler-wrapper = { module = "com.braisgabin.detekt:kotlin-compiler-wrapper", version = "0.0.4" }
+detekt-kotlin-compiler-wrapper = { module = "com.braisgabin.detekt:kotlin-compiler-wrapper", version = "0.1.1" }
 
 faire-detekt-rules = { module = "com.github.Faire:faire-detekt-rules", version = "v0.2.1" }
 
